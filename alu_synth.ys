@@ -1,0 +1,13 @@
+read_verilog /home/student/VLSI_Bootcamp/Day1_Verilog/rtl/alu.v
+
+hierarchy -top alu
+
+proc
+opt
+check
+
+synth -top alu
+
+stat
+
+write_verilog netlist/alu_synth.v
